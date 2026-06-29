@@ -1,0 +1,105 @@
+{
+	"_version": "1.9.0",
+	"sap.app": {
+		"id": "webinarplugin",
+		"type": "application",
+		"title": "WebinarPlugin",
+		"description": "WebinarPlugin",
+		"i18n": "plugins/webinar/I18n/i18n.properties",
+		"applicationVersion": {
+			"version": "1.0.0"
+		},
+		"dataSources": {}
+	},
+	"sap.ui": {
+		"technology": "UI5",
+		"icons": {
+			"icon": "sap-icon://example",
+			"favIcon": "",
+			"phone": "",
+			"phone@2": "",
+			"tablet": "",
+			"tablet@2": ""
+		},
+		"deviceTypes": {
+			"desktop": true,
+			"tablet": true,
+			"phone": true
+		}
+	},
+	"sap.ui5": {
+		"rootView": {
+			"viewName": "webinarplugin.view.App",
+			"type": "XML"
+		},
+		"dependencies": {
+			"minUI5Version": "1.136.9",
+			"libs": {
+				"sap.ui.core": {},
+				"sap.m": {},
+				"sap.f": {},
+				"computec.appengine.common": {},
+				"computec.appengine.uicore": {}
+			}
+		},
+		"contentDensities": {
+			"compact": true,
+			"cozy": true
+		},
+		"models": {},
+		"resources": {
+			"css": [
+				{
+					"uri": "./assets/style/style.css"
+				}
+			]
+		},
+		"routing": {
+			"config": {
+				"routerClass": "computec.appengine.uicore.plugin.m.PluginRouter",
+				"viewType": "XML",
+				"viewPath": "webinarplugin.view",
+				"controlId": "app",
+				"controlAggregation": "pages",
+				"async": true
+			},
+			"routes": [
+				{
+					"pattern": "",
+					"name": "empty",
+					"target": "home"
+				},
+				{
+					"pattern": "home",
+					"name": "home",
+					"target": "home"
+				},
+				{
+					"pattern": "items",
+					"name": "items",
+					"target": "items"
+				},
+				{
+					"pattern": "itemsProcessing/{itemCodes}",
+					"name": "itemsProcessing",
+					"target": "itemsProcessing"
+				}
+
+			],
+			"targets": {
+				"home": {
+					"viewName": "Home",
+					"viewId": "Home"
+				},
+				"items": {
+					"viewName": "Items",
+					"viewId": "Items"
+				},
+				"itemsProcessing": {
+					"viewName": "ItemsProcessing",
+					"viewId": "ItemsProcessing"
+				}
+			}
+		}
+	}
+}

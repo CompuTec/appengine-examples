@@ -1,0 +1,47 @@
+{
+  "ConnectionStrings": {
+    "DefaultDbProvider": "Hana",
+    "DefaultConnection": "Database=DEV;server=hanadev:30013;uid=SYSTEM;password={Password};current Schema=CTAPPDATA"
+  },
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft": "Warning",
+      "Microsoft.Hosting.Lifetime": "Information"
+    },
+    "Console": {
+      "IncludeScopes": true
+    },
+    "Debug": {
+      "IncludeScopes": true
+    },
+    "NLog": {
+      "IncludeScopes": true,
+      "RemoveLoggerFactoryFilter": false
+    }
+  },
+  "NLog": {
+    "targets": {
+      "file": {
+        "type": "File",
+        "fileName": "${specialfolder:folder=CommonApplicationData:cached=true}\\CompuTec\\AppEngine\\Logs\\DEV-${username}-${shortdate}.log"
+      }
+    },
+    "Rules": [
+      {
+        "logger": "*",
+        "minLevel": "Trace",
+        "writeTo": "file"
+      }
+    ]
+  },
+  "DevelopmentConfiguration": {
+    "Enabled": true,
+    "Plugins": [
+      "{Path}\\WebinarPlugin\\dev.config.json"
+    ]
+
+  },
+  "AppEngineInstance": "7fc37630-49ee-4f0d-abc8-093f3e67285d",
+  "DefaultAppEngineInstanceName": "Developemt From Sources Example"
+}

@@ -1,0 +1,44 @@
+<mvc:View controllerName="webinarplugin.controller.Items"
+		  xmlns="sap.m"
+		  xmlns:mvc="sap.ui.core.mvc">
+	<Page title="{i18n>appTitle}">
+		<Table items="{path: 'AE>/CustomViews/Simple(DataSource=\'OITM\')'}"
+			   id="itemsTable"
+			   selectionChange="onSelectionChange"
+			   growing="true"
+			   growingThreshold="20"
+			   growingScrollToLoad="true"
+			   mode="MultiSelect">
+			<headerToolbar>
+				<OverflowToolbar>
+					<SearchField width="30%"
+								 search="onSearch"/>
+					<ToolbarSpacer/>
+					<Button type="Emphasized"
+							text="processItems"
+							enabled="{VIEW>/processItemsButtonEnabled}"
+							press="onProcessItemsPress"></Button>
+				</OverflowToolbar>
+			</headerToolbar>
+
+			<columns>
+				<Column width="12em">
+					<Text text="Product"/>
+				</Column>
+				<Column hAlign="End">
+					<Text text="OnHand"/>
+				</Column>
+			</columns>
+			<items>
+				<ColumnListItem vAlign="Middle">
+					<cells>
+						<ObjectIdentifier title="{path: 'AE>ItemName', type: 'sap.ui.model.type.String'}"
+										  text="{path: 'AE>ItemCode', type: 'sap.ui.model.type.String'}"/>
+						<Text text="{path: 'AE>OnHand', type: 'computec.appengine.common.types.Quantity'}"/>
+					</cells>
+				</ColumnListItem>
+			</items>
+
+		</Table>
+	</Page>
+</mvc:View>
