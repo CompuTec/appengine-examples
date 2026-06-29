@@ -1,0 +1,9 @@
+<mvc:View
+		controllerName="webinarplugin.controller.Home"
+		xmlns="sap.m"
+		xmlns:mvc="sap.ui.core.mvc">
+	<Page title="{i18n>appTitle}">
+		<Button text="{i18n>testButton}" press="onTestPress"></Button>
+		<Button text="{i18n>gotoItems}" press="onGotoItemsPress"></Button>
+	</Page>
+</mvc:View>

@@ -1,0 +1,40 @@
+{
+	"name": "TemplatePluginId",
+	"description": "UI5 Application: TemplatePluginId",
+	"version": "1.0.0",
+	"author": "",
+	"private": true,
+	"scripts": {
+		"build": "npm-run-all clean-webapp build:ts build:ui5 copy-build-to-webapp clean-dbg-maps",
+		"build:ts": "babel src --out-dir webapp --extensions \".ts,.js\" --copy-files",
+		"build:ui5": "ui5 build --clean-dest --loglevel error",
+		"watch": "npm-run-all clean-webapp watch:ts",
+		"watch:ts": "babel src --out-dir webapp --source-maps inline --extensions \".ts,.js\" --copy-files --watch",
+		"ts-typecheck": "tsc --noEmit",
+		"lint": "eslint src",
+		"clean-webapp": "rimraf ./webapp/ && mkdir webapp",
+		"clean-dbg-maps": "rimraf --glob \"./webapp/**/!(Component-preload|Component).js\" \"./webapp/**/*.map\" \"./webapp/**/*.ts\" \"./webapp/**/*.xml\"",
+		"copy-build-to-webapp": "ncp ./dist ./webapp --clobber=true"
+	},
+	"devDependencies": {
+		"@babel/cli": "^7.27.0",
+		"@babel/core": "^7.26.10",
+		"@babel/plugin-transform-object-rest-spread": "^7.20.0",
+		"@babel/preset-env": "^7.26.9",
+		"@babel/preset-typescript": "^7.27.0",
+		"@eslint/js": "^9.0.0",
+		"@sapui5/types": "~1.120.0",
+		"@types/jquery": "3.5.32",
+		"@ui5/cli": "^4.0.0",
+		"babel-preset-transform-ui5": "^7.8.0",
+		"eslint": "^9.0.0",
+		"globals": "^15.0.0",
+		"ncp": "^2.0.0",
+		"npm-run-all": "^4.1.5",
+		"rimraf": "^6.0.1",
+		"typescript": "^5.4.0",
+		"typescript-eslint": "^8.0.0",
+		"@computec/uicore": "^3.1.0",
+		"@computec/common": "^3.1.0"
+	}
+}

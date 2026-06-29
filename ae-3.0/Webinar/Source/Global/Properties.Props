@@ -1,0 +1,10 @@
+<Project>
+    <PropertyGroup>
+        <Version>1.0.0.2</Version>
+		<CTCoreVersion>3.0.1.556</CTCoreVersion>
+        <Authors>CompuTec S.A.</Authors>
+        <Copyright>CompuTec S.A.</Copyright>    
+        <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+        <RunNpmTask>true</RunNpmTask>
+    </PropertyGroup>
+</Project>

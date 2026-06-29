@@ -1,0 +1,14 @@
+{
+  "profiles": {
+     
+    "Default": {
+      "commandName": "Executable",
+      "executablePath": "C:\\Program Files\\CompuTec\\AppEngine\\CompuTec.AppEngine.Host.DevApp.core.exe",
+      "workingDirectory": "C:\\Program Files\\CompuTec\\AppEngine",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "default",
+        "CT_DEBUG": "{Path}\\WebinarPlugin\\Properties\\DevAeConfig.config.json"
+      }
+    }
+  }
+}

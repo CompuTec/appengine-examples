@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<messageTranslations xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+					 xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Message id="appTitle"
+			 param="0">
+		<translation lang="Default">WebinarPlugin English</translation>
+		<translation lang="ln_English">WebinarPlugin English</translation>
+		<translation lang="ln_Polish">WebinarPlugin Polish</translation>
+		<translation lang="ln_Hebrew">WebinarPlugin Hebrew</translation>
+		<translation lang="ln_Spanish_Ar">WebinarPlugin Spanish (Argentina)</translation>
+		<translation lang="ln_Spanish_Pa">WebinarPlugin Spanish (Panama)</translation>
+		<translation lang="ln_German">WebinarPlugin German</translation>
+		<translation lang="ln_Serbian">WebinarPlugin Serbian</translation>
+		<translation lang="ln_Danish">WebinarPlugin Danish</translation>
+		<translation lang="ln_Norwegian">WebinarPlugin Norwegian</translation>
+		<translation lang="ln_Italian">WebinarPlugin Italian</translation>
+		<translation lang="ln_Hungarian">WebinarPlugin Hungarian</translation>
+		<translation lang="ln_Chinese">WebinarPlugin Chinese</translation>
+		<translation lang="ln_Dutch">WebinarPlugin Dutch</translation>
+		<translation lang="ln_Finnish">WebinarPlugin Finnish</translation>
+		<translation lang="ln_Greek">WebinarPlugin Greek</translation>
+		<translation lang="ln_Portuguese">WebinarPlugin Portuguese</translation>
+		<translation lang="ln_Swedish">WebinarPlugin Swedish</translation>
+		<translation lang="ln_French">WebinarPlugin French</translation>
+		<translation lang="ln_Spanish">WebinarPlugin Spanish</translation>
+		<translation lang="ln_Russian">WebinarPlugin Russian</translation>
+		<translation lang="ln_Spanish_La">WebinarPlugin Spanish (Latin America)</translation>
+		<translation lang="ln_Czech_Cz">WebinarPlugin Czech</translation>
+		<translation lang="ln_Slovak_Sk">WebinarPlugin Slovak</translation>
+		<translation lang="ln_Korean_Kr">WebinarPlugin Korean</translation>
+		<translation lang="ln_Portuguese_Br">WebinarPlugin Portuguese (Brazil)</translation>
+		<translation lang="ln_Japanese_Jp">WebinarPlugin Japanese</translation>
+		<translation lang="ln_Turkish_Tr">WebinarPlugin Turkish</translation>
+		<translation lang="ln_TrdtnlChinese_Hk">WebinarPlugin Traditional Chinese (Hong Kong)</translation>
+	</Message>
+	<Message id="testButton"
+			 param="0">
+		<translation lang="Default">Test Button</translation>
+		<translation lang="ln_English">Test Button</translation>
+	</Message>
+	<Message id="testButtonMsg"
+			 param="1">
+		<translation lang="Default">Test Button Pressed: {0}!</translation>
+		<translation lang="ln_English">Test Button Pressed: {0}!</translation>
+	</Message>
+	<Message id="itemsPageTitle"
+			 param="0">
+		<translation lang="Default">Items</translation>
+		<translation lang="ln_English">Items</translation>
+	</Message>
+</messageTranslations>

@@ -1,0 +1,8 @@
+{
+  "SourceDirectory": "",
+  "OutputDll": "bin\\Debug\\net8.0\\WebinarPlugin.dll",
+  "Dependencies": [
+  ],
+  "MapWwwAppFolder": true
+}
+ 

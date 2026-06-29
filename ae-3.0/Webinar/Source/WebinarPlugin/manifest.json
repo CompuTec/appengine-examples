@@ -1,0 +1,36 @@
+﻿{
+  "version": "1.0.1",
+  "id": "WebinarPlugin",
+  "name": "WebinarPlugin",
+  "PluginType": "plugin",
+  "icon": "sap-icon://machine",
+  "Assembly": "WebinarPlugin.dll",
+  "MinimumCoreLevel": "3.0.1.289",
+  "company": "YourCompany",
+  "api": {
+    "routePrefix": "webinar",
+    "assemblies": [
+    ],
+    "dependencies": {
+    }
+  },
+  "ui": {
+    "translationFile": "Translations\\messages.xml",
+    "apps": [
+      {
+        "icon": "sap-icon://machine",
+        "namespace": "webinarplugin",
+        "tile": "WebinarPlugin",
+        "target": "home",
+        "type": "user"
+      }
+    ],
+    "sapForms": [],
+    "webupModules": [
+      {
+        "moduleId": "SalesOrder",
+        "buildPath": "uiapi\\___PLUGIN_ID____1.0.0\\___MODULE___SalesOrder\\dist"
+      }
+    ]
+  }
+}
